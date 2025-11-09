@@ -209,18 +209,9 @@ Desenvolvido em parceria com a **ONG Por Amor – Ações Sociais**.
 
 Este projeto é um trabalho acadêmico desenvolvido para fins educacionais e de impacto social.
 
----
+ ---
 
-## 📞 Contato
-
-- **GitHub:** [@RosanaTSF](https://github.com/RosanaTSF)
-- **Repositório:** [MudePoc](https://github.com/RosanaTSF/MudePoc)
-
----
-
-<div align="center">
-
-**Feito com 💜 pela equipe UNIVESP**
+**Feito com 💜 pelos alunos de Tecnologia da UNIVESP**
 
 *Transformando vidas através da tecnologia e do voluntariado*
 
