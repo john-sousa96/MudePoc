@@ -1,4 +1,4 @@
-# 💜 Mude - Gestão de Voluntariado
+# Mude - Gestão de Voluntariado
 
 <div align="center">
 
@@ -211,7 +211,7 @@ Este projeto é um trabalho acadêmico desenvolvido para fins educacionais e de 
 
  ---
 
-**Feito com 💜 pelos alunos de Tecnologia da UNIVESP**
+**Feito pelos alunos de Tecnologia da UNIVESP**
 
 *Transformando vidas através da tecnologia e do voluntariado*
 
